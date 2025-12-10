@@ -1,0 +1,11 @@
+{
+  "name": "uss-hrms",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "dependencies": {
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-router-dom": "^6.28.0"
+  }
+}
